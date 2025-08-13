@@ -15,7 +15,7 @@ if "texto" not in st.session_state:
 if "audio_generado" not in st.session_state:
     st.session_state.audio_generado = None
 
-uploaded_audio = st.file_uploader("Subir arhivo", type=["wav", "mp3", "ogg"])
+uploaded_audio = st.file_uploader("Subir arhivo", type=["wav", "mp3", "ogg","m4a","aac"])
 
 if uploaded_audio:
     st.audio(uploaded_audio, format="audio/wav")
